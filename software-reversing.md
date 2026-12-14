@@ -477,6 +477,7 @@ Misc
 * [S2E](https://s2e.systems/) - platform for in-vivo analysis of software systems.
 * [miasm](https://miasm.re/) - analyze / modify / generate binary program with python.
 * [soot](https://github.com/soot-oss/soot) - java optimization framework.
+* [XRef](https://github.com/alex09x/xref) - command-line reverse engineering tool for ELF, Mach-O and PE binaries and .NET assemblies: cross-references, call graphs, pseudo-C and JSON/MCP output.
 
 Symbolic Execution
 
