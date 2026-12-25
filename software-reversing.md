@@ -490,6 +490,7 @@ Symbolic Execution
 Binary Lifting
 
 * [McSema](https://github.com/lifting-bits/mcsema) - framework for lifting x86, amd64, and aarch64 program binaries to LLVM bitcode.
+* [Graftline](https://github.com/nazeeh111/graftline) - runs a selected native ARM64 Mach-O feature without loading its original library.
 
 Theorem Provers & Solvers
 
